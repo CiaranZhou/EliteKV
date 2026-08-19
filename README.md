@@ -1,3 +1,5 @@
+
+
 # EliteKV
 【paper】[EliteKV: Scalable KV Cache Compression via RoPE Frequency Selection and Joint Low-Rank Projection](https://arxiv.org/abs/2503.01586)
 
@@ -44,7 +46,7 @@ You can visualize the result using *dimension_allocation/draw_fig.ipynb*
 **Model Conversion**
 ```bash
 python convert/convert.py \
-    --model_path path/to/model \
+    --model_path path/to/your/model \
     --pe_mode EliteKV \
     --half_of_rope_dim 12 \
     --kv_dim 2048 \
@@ -69,4 +71,3 @@ we evaluate our method by using [lm-evaluation-harness](https://github.com/Eleut
       url={https://arxiv.org/abs/2503.01586}, 
 }
 ```
-
